@@ -1,0 +1,10 @@
+## v0.4.0-alpha
+
+- Internal engineering preview: free-model routing now survives long prompts, oversized project instructions and big threads.
+- Streaming backpressure added so a slow reader can never stall a turn.
+- Local model detection so the picker only lists what this machine can actually run.
+- Eight colour themes, a non-blocking update card, and GitHub browse/clone built in.
+
+Public desktop binaries will unlock once beta testing begins.
+
+Join the discord for more: https://discord.gg/V9eJ7wYYry
