@@ -1,7 +1,5 @@
-## v0.4.3-alpha
-
-- Prompts now go in as a real system prompt, so the model actually follows them.
-- Removed the thin blue strip that clung to the top of the window on Windows 11.
-- Status bar shows the true build version instead of a hardcoded one.
-
-Join the discord for more: https://discord.gg/forgeai
+{
+  "version": "0.4.3-alpha",
+  "notes": "Prompts now go in as a real system prompt, so the model actually follows them.\n\n- Removed the thin blue strip that clung to the top of the window on Windows 11.\n- Status bar shows the true build version instead of a hardcoded one.\n\nJoin the discord for more: https://discord.gg/forgeai",
+  "url": "https://github.com/whozzdrew/forge-releases/releases/download/Desktop/Forge.Desktop_0.4.3-alpha_x64-setup.exe"
+}
