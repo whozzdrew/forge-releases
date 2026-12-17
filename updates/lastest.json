@@ -1,9 +1,7 @@
-## v0.4.1-alpha
+## v0.4.2-alpha
 
-- Enter now sends, Shift+Enter makes a newline — no setting to get stuck on anymore.
-- Update card rebuilt: cleaner layout, no skip button, and it greets you every launch while the sidebar keeps the upgrade button.
-- Fixed console windows flashing when Forge checks your network route.
-- Removed the stray blue window border on Windows 11.
-- Status bar now shows the real build version.
+- Prompts now go in as a real system prompt, so the model actually follows them.
+- Removed the thin blue strip that clung to the top of the window on Windows 11.
+- Status bar shows the true build version instead of a hardcoded one.
 
 Join the discord for more: https://discord.gg/V9eJ7wYYry
