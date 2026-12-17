@@ -1,0 +1,6 @@
+{
+  "version": "0.4.3-alpha",
+  "notes": "System prompt control sits beside the model picker — edit it and switch injection on or off without leaving the chat. The update notice now stays silent when you're already on the latest build, and the Windows blue border is gone.\n\n- Prompt chip next to the model selector opens the system prompt editor\n- Toggle prompt injection on or off per request\n- Prompt saves per conversation with a global fallback\n- Update card and sidebar pill only appear when a newer version exists\n- Blue Windows 11 window border removed\n- Build version now matches the release name (0.4.3-alpha)",
+  "url": "https://github.com/whozzdrew/forge-releases/releases/download/Desktop/Forge.Desktop_0.4.3-alpha_x64-setup.exe",
+  "publishedAt": "2026-12-16T22:20:00Z"
+}
