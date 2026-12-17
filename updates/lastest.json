@@ -1,4 +1,4 @@
-## v0.4.0-alpha
+## v0.4.1-alpha
 
 - Internal engineering preview: free-model routing now survives long prompts, oversized project instructions and big threads.
 - Streaming backpressure added so a slow reader can never stall a turn.
