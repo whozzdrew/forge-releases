@@ -1,0 +1,5 @@
+{
+  "version": "0.4.4-alpha",
+  "notes": "Free models now match by stable id instead of display name, so an upstream rename no longer makes one vanish from the picker. The catalog also refreshes itself in the background on launch, and the new Jev 1.13 Free shows up automatically.\n\n- Model allowlist matches by model id with a name fallback\n- Silent catalog sync on boot picks up renames and new free models\n- Jev 1.13 Free added\n- Tidepool Alpha Free removed — no longer served by the gateway",
+  "url": "https://github.com/whozzdrew/forge-releases/releases/download/Desktop/Forge.Desktop_0.4.4-alpha_x64-setup.exe"
+}
