@@ -1,9 +1,9 @@
 ## v0.4.1-alpha
 
-- Internal engineering preview: free-model routing now survives long prompts, oversized project instructions and big threads.
-- Streaming backpressure added so a slow reader can never stall a turn.
-- Local model detection so the picker only lists what this machine can actually run.
-- Eight colour themes, a non-blocking update card, and GitHub browse/clone built in.
-
+- Enter now sends, Shift+Enter makes a newline — no setting to get stuck on anymore.
+- Update card rebuilt: cleaner layout, no skip button, and it greets you every launch while the sidebar keeps the upgrade button.
+- Fixed console windows flashing when Forge checks your network route.
+- Removed the stray blue window border on Windows 11.
+- Status bar now shows the real build version.
 
 Join the discord for more: https://discord.gg/V9eJ7wYYry
